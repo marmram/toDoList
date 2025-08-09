@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    transition: all ease .2s;
+    /* outline: 1px solid red; */
+
+}
+
+p {
+    margin: 0;
+}
+
+body {
+    font-family: "Vazirmatn";
+    color: #fff;
+}
+
+:root {
+    --blueTick: #0d6efd;
+    --taskBg: #050537;
+}
+
+.container {
+    height: 100%;
+    padding: 4rem 1rem;
+
+}
+
+.title h1 {
+    margin-bottom: 3rem;
+}
+
+.subjectButtons {
+    gap: 1rem;
+}
+
+.todoSec {
+    height: 100vh;
+    background-color: rgb(3, 3, 42);
+}
+
+.status-menu {
+    transition: all ease-in .4s;
+    max-height: 0;
+    margin-right: 50%;
+}
+
+.status-menu li {
+    padding: 5px 10px;
+    margin-top: 2px;
+
+}
+.statusBtn{
+    width: 110px;
+}
+
+.task {
+    background-color: var(--taskBg);
+    padding: 1.5rem 1.5rem;
+    border-radius: 1rem;
+}
+
+.task p {
+    margin-right: 1rem;
+}
+
+.checkBox {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border-radius: .7rem;
+    border: #fff 2px solid;
+}
+
+.tick {
+    display: none;
+}
+
+.checkBoxOn {
+    background-color: #0d6efd;
+    border: var(--blueTick) 2px solid;
+}
+
+.tickOn {
+    display: block;
+}
+
+.subjectButtons {
+    width: 30%;
+}
+
+.addTaskPop {
+    background-color: var(--taskBg);
+    padding: 2rem 0;
+}
+
+.close {
+    color: #fff;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: red;
+}
+
+
+.addTitle span {
+    text-align: left;
+}
+
+@media screen and (max-width: 767px) {
+
+    .addTitle {
+        gap: 2rem;
+    }
+
+    .addTitle h3 {
+        font-size: 18px;
+        text-align: right;
+    }
+
+
+    .addName input {
+        width: 100% !important;
+    }
+
+    #cancel {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 990px) {
+
+    .statusBtn {
+        display: none;
+    }
+
+    .addTitle {
+        gap: 2rem;
+    }
+
+    .addTitle h3 {
+        font-size: 18px;
+        text-align: right;
+    }
+
+
+    .addName input {
+        margin-bottom: 2rem;
+        width: 100% !important;
+    }
+
+    .taskButtons {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 3rem;
+    }
+}
